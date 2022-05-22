@@ -1,0 +1,1 @@
+The wiki is in work-in-progress. Documentation will mainly be focused on new format of subplugins and configs.
