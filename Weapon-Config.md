@@ -9,10 +9,23 @@ TBA
 FF2R provides custom attributes that's able to be used on weapons with a majority requiring Custom Attributes Framework {Link Here} to function.
 
 ### `damage vs bosses`
-Damage multiplier that only effects bosses
+Damage multiplier that only effects bosses. Works without Custom Attributes Framework but damage multiplier will effect against non-bosses too.
+
+### `primary damage vs bosses`
+Damage multiplier that only effects bosses while using a primary weapon. Useful for other slot items buffing another.
+
+### `secondary damage vs bosses`
+Damage multiplier that only effects bosses while using a secondary weapon. Useful for other slot items buffing another.
+
+### `melee damage vs bosses`
+Damage multiplier that only effects bosses while using a melee weapon. Useful for other slot items buffing another.
 
 ### `charge outlines bosses`
 Outlines the boss on hit for X seconds. If the weapon has a charge meter, it can provide up to a x3 duration multiplier on full charge.
+
+### `mod crit type on bosses`
+If set to 1, will always mini-crit bosses unless already crit boosted.  
+If set to 2, will always critically hit bosses.
 
 ### TBA
 
