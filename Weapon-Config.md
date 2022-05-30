@@ -23,11 +23,22 @@ Damage multiplier that only effects bosses while using a melee weapon. Useful fo
 ### `charge outlines bosses`
 Outlines the boss on hit for X seconds. If the weapon has a charge meter, it can provide up to a x3 duration multiplier on full charge.
 
+### `backstab damage percent`
+Overrides damage dealt by backstabbing a boss with a percentage based value based on the boss's max health.
+
 ### `mod crit type on bosses`
 If set to 1, will always mini-crit bosses unless already crit boosted.  
 If set to 2, will always critically hit bosses.
 
+### `mod crit type glow`
+This simulates previous FF2 logic by having the deployed weapon receive a crit boost.  
+If set to 1, will always be mini-crit boosted while deployed.  
+If set to 2, will always be crit boosted while deployed.  
+If set to 3, both effects of 1 and 2 are applied.
+
 ### TBA
 
 ## Weapon Changes Menu
+Weapon changes that are done in the config are automatically reflected in the weapon changes menu. Custom attributes can also be shown if the translation exists in `ff2_rewrite.phrases.txt`. Custom attributes can also be for display only, such uses are the custom attribute `"custom DISPLAY ONLY"` if you wish to display your own changes or notes about a weapon change.
+
 TBA
