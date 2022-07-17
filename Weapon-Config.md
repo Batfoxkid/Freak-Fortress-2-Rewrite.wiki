@@ -20,11 +20,26 @@ Damage multiplier that only effects bosses while using a secondary weapon. Usefu
 ### `melee damage vs bosses`
 Damage multiplier that only effects bosses while using a melee weapon. Useful for other slot items buffing another.
 
+### `mod attribute hit stale`
+Applies an attribute for every hit (excluding status effects) on a boss. It will default to 1.0 if a given attribute does not exist and will add the value given each time. The format is similar to an attribute string, eg. `96 ; 0.02`
+
+### `mid-air damage vs bosses`
+Damage multiplier that only effects bosses while the user is blast jumping. `sound_marketed` is played from the boss on a successful hit if the attribute `mod crit while airborne` (267) is also on the weapon.
+
 ### `charge outlines bosses`
 Outlines the boss on hit for X seconds. If the weapon has a charge meter, it can provide up to a x3 duration multiplier on full charge.
 
 ### `backstab damage percent`
 Overrides damage dealt by backstabbing a boss with a percentage based value based on the boss's max health.
+
+### `primary ammo from damage`
+Damage dealt by any weapon to a boss will grant primary ammo, ignoring max ammo limit.
+
+### `secondary ammo from damage`
+Damage dealt by any weapon to a boss will grant secondary ammo, ignoring max ammo limit.
+
+### `mod airblast stale`
+Increases the delay between airblasts with every airblast on a boss.
 
 ### `mod crit type on bosses`
 If set to 1, will always mini-crit bosses unless already crit boosted.  
