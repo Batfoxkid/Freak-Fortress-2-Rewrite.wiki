@@ -5,11 +5,35 @@ The default weapon config provided focuses on very few stat changes with the exc
 ## Config Format
 TBA
 
+## Stock Attributes
+FF2R changes some existing attribute exists by applying new effects when interacting with a boss or changes while the gamemode is active.
+
+### `silent killer` #156
+Backstabbing a boss won't make the boss play their `sound_stabbed` sound.
+
+### `add cloak on hit` #166
+If any weapon has this, backstabbing a boss will also prevent cloaking for the duration of the knife stun.
+
+### `sanguisuge` #217
+Backstabbing a boss will give 250% max health instead of it's usual 200%.
+
+### `sapper kills collect crits` #296
+Backstabbing a boss will grant a critical hit for the weapon but can increase the attribute value to give more.
+
+### `armor piercing` #399
+Multiplies backstab damage dealt on a boss.
+
+### `damage bonus while disguised` #410
+Deals mini-crits to bosses while disguised.
+
+### `rocketjump attackrate bonus` #621
+Deals mini-crits to bosses from rockets affected by speed bonus.
+
 ## Custom Attributes
-FF2R provides custom attributes that's able to be used on weapons with a majority requiring Custom Attributes Framework {Link Here} to function.
+FF2R provides custom attributes that's able to be used on weapons with a majority requiring [Custom Attributes Framework](https://github.com/nosoop/SM-TFCustAttr) to function.
 
 ### `damage vs bosses`
-Damage multiplier that only effects bosses. Works without Custom Attributes Framework but damage multiplier will effect against non-bosses too.
+Damage multiplier that only effects bosses. Works without [Custom Attributes Framework](https://github.com/nosoop/SM-TFCustAttr) but damage multiplier will effect against non-bosses too.
 
 ### `primary damage vs bosses`
 Damage multiplier that only effects bosses while using a primary weapon. Useful for other slot items buffing another.
@@ -32,6 +56,12 @@ Outlines the boss on hit for X seconds. If the weapon has a charge meter, it can
 ### `backstab damage percent`
 Overrides damage dealt by backstabbing a boss with a percentage based value based on the boss's max health.
 
+### `backstab stale restore`
+Overrides backstab stale time to this amount without scaling over time effects.
+
+### `backstab stale multi`
+Overrides backstab stale damage multiplier to this amount without scaling over time effects.
+
 ### `primary ammo from damage`
 Damage dealt by any weapon to a boss will grant primary ammo, ignoring max ammo limit.
 
@@ -51,7 +81,8 @@ If set to 1, will always be mini-crit boosted while deployed.
 If set to 2, will always be crit boosted while deployed.  
 If set to 3, both effects of 1 and 2 are applied.
 
-### TBA
+### `multi boss rage`
+Multiplies how much rage the boss gains from damage dealt by this weapon.
 
 ## Weapon Changes Menu
 Weapon changes that are done in the config are automatically reflected in the weapon changes menu. Custom attributes can also be shown if the translation exists in `ff2_rewrite.phrases.txt`. Custom attributes can also be for display only, such uses are the custom attribute `"custom DISPLAY ONLY"` if you wish to display your own changes or notes about a weapon change.
