@@ -13,12 +13,12 @@ The default weapon config provided focuses on very few stat changes with the exc
 		"attributes"	// Named attributes
 		{
 			"airblast cost scale hidden"	"0.5"	// Overrides attribute
-		}
-		
-		"custom"	// Custom attributes
-		{
-			"damage vs bosses"	"2.0"
-			"mod airblast stale"	"0.2"
+			
+			"custom"	// Custom attributes
+			{
+				"damage vs bosses"	"2.0"
+				"mod airblast stale"	"0.2"
+			}
 		}
 	}
 }
