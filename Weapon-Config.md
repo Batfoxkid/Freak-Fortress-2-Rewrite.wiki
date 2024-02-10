@@ -118,7 +118,7 @@ Multiplies backstab damage dealt on a boss.
 ### `kill forces attacker to laugh` #409
 Forced to laugh upon hitting a boss.
 
-### `damage bonus while disguised` #410
+### `damage bonus while disguised` #410 (Currently nonfunctional)
 Deals mini-crits to bosses while disguised.
 
 ### `dmg taken increased` #412
