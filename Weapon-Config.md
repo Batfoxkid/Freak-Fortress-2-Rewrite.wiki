@@ -104,7 +104,7 @@ Heals and overheals up to 175% upon hitting a boss.
 ### `honorbound` #226
 Feeds honor upon hitting a boss.
 
-### `sapper kills collect crits` #296
+### `sapper kills collect crits` #296 (Currently nonfunctional)
 Backstabbing a boss will grant a critical hit for the weapon but can increase the attribute value to give more.
 
 ### `rage on kill` #387
@@ -118,7 +118,7 @@ Multiplies backstab damage dealt on a boss.
 ### `kill forces attacker to laugh` #409
 Forced to laugh upon hitting a boss.
 
-### `damage bonus while disguised` #410 (Currently nonfunctional)
+### `damage bonus while disguised` #410
 Deals mini-crits to bosses while disguised.
 
 ### `dmg taken increased` #412
@@ -227,6 +227,15 @@ If set to 3, both effects of 1 and 2 are applied.
 
 ### `multi boss rage`
 Multiplies how much rage the boss gains from damage dealt by this weapon.
+
+### `mod stun boss on hit`
+Stuns boss on hit. No slowdown, but force thirdperson state.
+
+### `mod rage loss on hit`
+Reduces the boss's rage on hit.
+
+### `jarate is rage loss`
+Reduces the boss's rage instead of being jarated. 
 
 ## Weapon Changes Menu
 Weapon changes that are done in the config are automatically reflected in the weapon changes menu. Custom attributes can also be shown if the translation exists in `ff2_rewrite.phrases.txt`. Custom attributes can also be for display only, such uses are the custom attribute `"custom DISPLAY ONLY"` if you wish to display your own changes or notes about a weapon change.
